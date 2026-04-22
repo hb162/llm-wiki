@@ -1,0 +1,12 @@
+{
+  "name": "Query the wiki",
+  "version": "1.0.0",
+  "description": "Ask a question about the wiki. Shows up in chat as /query.",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Ask the user: \"What's your question?\" Once they answer, run `python tools/kb.py search \"<their question>\"` to get the top 3 matching wiki files. Read those files and answer from wiki content only. If the wiki does not cover the topic, say so plainly — do not invent from training data."
+  }
+}
